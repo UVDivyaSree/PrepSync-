@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PrepSync | Dashboard</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2 class="logo">PrepSync</h2>
+
+        <p class="subtitle">AI Resume Analyzer</p>
+
+        <nav>
+
+            <a href="#" class="active">Dashboard</a>
+            <a href="resume.html">Resume</a>
+            <a href="job-description.html">Job Description</a>
+            <a href="analysis.html">Analysis</a>
+            <a href="history.html">History</a>
+            <a href="reports.html">Reports</a>
+            <a href="interview.html">Interview Prep</a>
+
+        </nav>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="content">
+
+        <!-- Welcome -->
+
+        <header class="welcome">
+
+            <div>
+
+                <h1>
+                    Welcome Back,
+                    <span id="userName">Divya</span>
+                </h1>
+
+                <p>
+                    Track your resume performance, analyze job descriptions,
+                    and improve your ATS score.
+                </p>
+
+            </div>
+
+            <p id="todayDate"></p>
+
+        </header>
+
+        <!-- Main Cards -->
+
+        <div class="cards">
+
+            <!-- Resume -->
+
+            <div class="card">
+
+                <h3>Resume</h3>
+
+                <p>Not Uploaded</p>
+
+                <button class="card-btn" id="resumeBtn">
+                    Upload Resume
+                </button>
+
+            </div>
+
+            <!-- Job Description -->
+
+            <div class="card">
+
+                <h3>Job Description</h3>
+
+                <p>Not Uploaded</p>
+
+                <button class="card-btn" id="jdBtn">
+                    Upload Job Description
+                </button>
+
+            </div>
+
+            <!-- Analyze -->
+
+            <div class="card">
+
+                <h3>Resume Analysis</h3>
+
+                <p>Ready to Analyze</p>
+
+                <button class="card-btn" id="analysisBtn">
+                    Analyze Resume
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Result Cards -->
+
+        <div class="stats">
+
+            <div class="card">
+
+                <h3>Latest ATS Score</h3>
+
+                <p class="score">--</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Match Percentage</h3>
+
+                <p class="score">--</p>
+
+            </div>
+
+        </div>
+
+        <!-- Recent Activity -->
+
+        <div class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <p>No analyses available.</p>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>
